@@ -1,6 +1,6 @@
 # URL Shortener - Laravel 11
 
-Sistema de encurtamento de URLs desenvolvido em Laravel 11 com arquitetura sênior utilizando Repository Pattern, Service Layer e Dependency Injection.
+Sistema de encurtamento de URLs desenvolvido em Laravel 11 utilizando Repository Pattern, Service Layer e Dependency Injection.
 
 ## Requisitos
 
